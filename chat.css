@@ -1,0 +1,188 @@
+:root {
+  --bg: #ffffff;
+  --muted: #f5f7f9;
+  --accent: #12a37f;
+  --bubble-in: #eef6fb;
+  --bubble-out: #14a07a;
+  --text: #222;
+  --muted-text: #9aa3a8;
+  --maxw: 420px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--muted);
+  font-family: Inter, Arial, sans-serif;
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.device {
+  width: 100%;
+  max-width: var(--maxw);
+  height: 812px;
+  background: var(--bg);
+  border-radius: 28px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid #f0f3f4;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h3{
+  margin: 0;
+}
+
+p{
+  margin: 3px;
+}
+
+.icon img{
+  width: 25px;
+  height: auto;
+  
+
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.content {
+  flex: 1;
+  padding: 18px;
+  overflow-y: auto;
+}
+
+.day-label {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.day-label span {
+  background: #e8eeee;
+  padding: 5px 10px;
+  border-radius: 12px;
+  color: #666;
+  font-size: 12px;
+}
+
+.msg {
+  display: flex;
+  margin-bottom: 18px;
+}
+
+.msg.left .bubble {
+  background: var(--bubble-in);
+  color: var(--text);
+  border-radius: 14px 14px 14px 4px;
+}
+
+.msg.right {
+  justify-content: flex-end;
+}
+
+.msg.right .bubble {
+  background: var(--bubble-out);
+  color: white;
+  border-radius: 14px 14px 4px 14px;
+}
+
+.bubble {
+  padding: 10px 14px;
+  max-width: 70%;
+  font-size: 14px;
+}
+
+.timestamp {
+  font-size: 11px;
+  color: var(--muted-text);
+  margin-top: 5px;
+}
+
+.audio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.audio .play {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.audio .bar {
+  flex: 1;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 5px;
+}
+
+.audio .time {
+  font-size: 12px;
+}
+
+.composer {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #e8eeee;
+  gap: 10px;
+}
+
+.composer .field {
+  flex: 1;
+  background: #f2f5f5;
+  border-radius: 22px;
+  padding: 10px 14px;
+}
+
+.composer input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+.composer button {
+  background: var(--accent);
+  border: none;
+  border-radius: 12px;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
